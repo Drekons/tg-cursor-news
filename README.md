@@ -49,6 +49,8 @@ curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
 
 Воркфлоу `.github/workflows/poll.yml`: cron `*/10 * * * *` и ручной `workflow_dispatch`. `last-seen.json` живёт в Actions cache.
 
+GitHub отключает scheduled-воркфлоу в публичном репозитории после 60 дней без коммитов (прогоны Actions не считаются). Любой пуш в репозиторий сбрасывает этот таймер.
+
 Secrets репозитория (Settings → Secrets and variables → Actions):
 
 | Secret | Что это |

@@ -1,5 +1,8 @@
 name: Poll feeds
 
+# GitHub disables scheduled workflows after 60 days of repo inactivity.
+# Any push to the repository resets that timer; Actions runs do not.
+
 on:
   schedule:
     - cron: "*/30 * * * *"
